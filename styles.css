@@ -1,0 +1,78 @@
+/* Estilo base general */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f3ff;      /* lila muy clarito */
+  color: #333;
+  margin: 0;
+}
+
+/* Header */
+header {
+  background-color: #5a4a78;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Títulos */
+h1, h2 {
+  margin: 0 0 10px 0;
+}
+
+/* Contenido principal */
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Tarjeta de mood */
+#mood-text {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Botones */
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#happy-btn {
+  background-color: #ffceea;
+}
+
+#calm-btn {
+  background-color: #cce9e4;
+}
+
+#focus-btn {
+  background-color: #ffe4aa;
+}
+
+/* Footer */
+footer {
+  background-color: #5a4a78;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+}
+/* Versión para pantallas pequeñas (ej: celular) */
+@media (max-width: 600px) {
+  main {
+    margin: 20px 10px;
+    padding: 0;
+  }
+
+  button {
+    width: 100%;      /* que los botones ocupen todo el ancho */
+    margin: 5px 0;
+  }
+}
